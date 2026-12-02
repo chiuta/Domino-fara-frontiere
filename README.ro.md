@@ -140,7 +140,7 @@ Runda 6:
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE`.
+Apache-2.0 — vezi fișierul `LICENSE`.
 
 ## Nume comerciale
 
@@ -152,7 +152,7 @@ Alexandru-Ionuț Chiuță (Alexio).
 
 ## Rezumat
 
-Un atlas de domino offline într-un singur fișier, cu zece variante jucabile împotriva unui AI local (Block, Draw, All Fives, Muggins, Sniff, Fives and Threes, Matador pe dublu-6/9/12, două versiuni latine 2 contra 2 în parteneriat și Mexican Train pe dublu-12), plus cinci intrări doar documentate (Chicken Foot, Bergen, Five Up, All Threes, versiuni latine regionale). Motorul de reguli este pur și separat de interfață, cu tablă în serpentină, derulare și zoom, joc complet cu tastatura și interfață în 8 limbi (și textele lungi din atlas sunt traduse). AI-ul nu vede niciodată mâinile ascunse (nivelul 3 numără piesele și deduce din pase); nivelurile 2 și 3 sunt la fel de puternice la Mexican Train, iar toate trei sunt aproximativ egale la Fives and Threes. Verificat cu 500 de partide AI contra AI validate independent pentru fiecare configurație (0 eșecuri), 227 de scenarii de reguli scrise de mână (plus 135 din auditul independent) și teste fuzz ale aspectului. Fără rețea, fără telemetrie, CSP strict. Fiecare aproximare este marcată în tabelul variantelor și în regulile din aplicație. Licență: MIT (vezi LICENSE). Surse ale regulilor: Pagat.com.
+Un atlas de domino offline într-un singur fișier, cu zece variante jucabile împotriva unui AI local (Block, Draw, All Fives, Muggins, Sniff, Fives and Threes, Matador pe dublu-6/9/12, două versiuni latine 2 contra 2 în parteneriat și Mexican Train pe dublu-12), plus cinci intrări doar documentate (Chicken Foot, Bergen, Five Up, All Threes, versiuni latine regionale). Motorul de reguli este pur și separat de interfață, cu tablă în serpentină, derulare și zoom, joc complet cu tastatura și interfață în 8 limbi (și textele lungi din atlas sunt traduse). AI-ul nu vede niciodată mâinile ascunse (nivelul 3 numără piesele și deduce din pase); nivelurile 2 și 3 sunt la fel de puternice la Mexican Train, iar toate trei sunt aproximativ egale la Fives and Threes. Verificat cu 500 de partide AI contra AI validate independent pentru fiecare configurație (0 eșecuri), 227 de scenarii de reguli scrise de mână (plus 135 din auditul independent) și teste fuzz ale aspectului. Fără rețea, fără telemetrie, CSP strict. Fiecare aproximare este marcată în tabelul variantelor și în regulile din aplicație. Licență: Apache-2.0 (vezi LICENSE). Surse ale regulilor: Pagat.com.
 
 ## Audit independent
 

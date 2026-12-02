@@ -138,7 +138,7 @@ Round 6:
 
 ## License
 
-MIT — see the `LICENSE` file.
+Apache-2.0 — see the `LICENSE` file.
 
 ## Trade names
 
