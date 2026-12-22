@@ -19,13 +19,13 @@
     "domino-fara-frontiere.prefs",
     "domino-fara-frontiere.tourn"
   ],
-  "sizeBytes": 1115432,
-  "sha256": "689a6714dfe076cc3b255f2a03b56451e582b2b5d1625510c0a80a5c3041e113",
+  "sizeBytes": 1117870,
+  "sha256": "f81224c88c969ee669c7d2a75ec9220f1a6543fad1bfac33000f7661c65d27f7",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×9",
+      "script-src": "sha256×10",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "base-uri": "'none'",
