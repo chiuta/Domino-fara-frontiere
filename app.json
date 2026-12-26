@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "domino-fara-frontiere",
   "name": "Domino fără frontiere — atlas de variante și joc contra AI",
-  "version": "2.2.5",
-  "updated": "2026-12-13",
+  "version": "2.3.0",
+  "updated": "2026-12-26",
   "description": "Atlas de domino cu 10 variante jucabile contra unui AI local — Block, Draw, All Fives, Muggins, Sniff, Fives and Threes, Matador, domino latin 2v2 (țintă 100), domino latin 200 și Mexican Train — plus 5 fișe doar în atlas (Chicken Foot, Bergen, Five Up, All Threes, variante latine regionale). Seturi double-6/9/12, 2–4 jucători, AI în 3 niveluri. Offline, fără rețea, fără cont.",
   "egress": [],
   "permissions": [
@@ -19,8 +19,8 @@
     "domino-fara-frontiere.prefs",
     "domino-fara-frontiere.tourn"
   ],
-  "sizeBytes": 1122865,
-  "sha256": "884dc5bb51eee716d131bfd96ec934f08f4be1d5370e8c96a9ee1ce0332a56d0",
+  "sizeBytes": 1123544,
+  "sha256": "738cc889024fbcb94346d788196d17fd6b0dac6159a3dd3d92bd381af53d238a",
   "csp": {
     "present": true,
     "directives": {
