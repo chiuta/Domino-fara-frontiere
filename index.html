@@ -8695,7 +8695,7 @@ TBL.addDict({
   Aplicație single-file, offline, fără telemetrie, fără cereri de rețea.
   Licență: Apache-2.0 (vezi fișierul LICENSE).
 -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-ixCig0cvL9xQLa1nn2zOyUVRwb3r2NPix1PQA6NRkbw=' 'sha256-XJMhzwmghgTqJWQvIHhW7l8ZR1YvS7QZydZ9Kp9iQnc=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-0gXIy2E8VHp0q57eQXzn5xQ7jQqle1H3qEUYPlct3x4=' 'sha256-QmBC5WxhaQNPuGkToefYw0A8N0dDsUIpjoC9qRtcNJ4=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-Xfi2lWpNsue3ofcSa6nKIqNj6Ud5N0Nl6+HJdsYSgNY=' 'sha256-QrjB1MbPYLmnffTbp57xa6SwKTdVSUGUyaLDtOnyJ+k=' 'sha256-YOXtliafEo00eCEz5wBztZGe8AQywGmkcA1G7T2Ab2A=' 'sha256-MTZjqdVUjV1hsF+JhmCtgeDHYfAsTrG21UtziozQcuk=' 'sha256-ixCig0cvL9xQLa1nn2zOyUVRwb3r2NPix1PQA6NRkbw=' 'sha256-XJMhzwmghgTqJWQvIHhW7l8ZR1YvS7QZydZ9Kp9iQnc=' 'sha256-YO40Pa9U54kBXfBS8s7ySLVhwIuT7JC9cMSApha5DIk=' 'sha256-ZGz1SbQ28QqNWBjUyVVpdJ2hB4n6vg2OG6vBfkQLDF8=' 'sha256-QmBC5WxhaQNPuGkToefYw0A8N0dDsUIpjoC9qRtcNJ4=' 'sha256-oYISwcu9ke0o6TuUMNjPJxQw8w6LC6/kQwqsZ5NKdh0='; style-src 'unsafe-inline'; img-src 'self' data:; base-uri 'none'; form-action 'none'; manifest-src 'self'; worker-src 'self'; upgrade-insecure-requests">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0d0a08">
@@ -8937,8 +8937,6 @@ footer p{ margin:.4em 0; }
 /* r9: text minim 12px pe ecrane înguste */
 @media (max-width:99999px){
 .stat span,
-.bandlabel,
-.endhint text,
 .pp .sc{font-size:12px !important}
 }
 
@@ -11931,7 +11929,9 @@ var K = {
  'tn.st.closed': L('Deconectat.','Disconnected.','Déconnecté.','Disconnesso.','Desconectado.','Desligado.','Getrennt.','Kapcsolat bontva.'),
  'tn.st.lost': L('Conexiune pierdută; se încearcă reluarea…','Connection lost; trying to recover…','Connexion perdue ; tentative de reprise…','Connessione persa; si tenta di riprendere…','Conexión perdida; intentando recuperarla…','Ligação perdida; a tentar recuperar…','Verbindung verloren; Wiederaufnahme wird versucht …','A kapcsolat megszakadt; újrapróbálkozás…'),
  'tn.st.got': L('Ai primit tabelul turneului de la organizator.','You received the tournament table from the organizer.','Vous avez reçu le tableau du tournoi de l’organisateur.','Hai ricevuto la tabella del torneo dall’organizzatore.','Has recibido la tabla del torneo del organizador.','Recebeu a tabela do torneio do organizador.','Du hast die Turniertabelle vom Organisator erhalten.','Megkaptad a verseny tábláját a szervezőtől.'),
- 'tn.st.reject': L('Rezultatul a fost refuzat de organizator.','The organizer rejected the result.','L’organisateur a refusé le résultat.','L’organizzatore ha rifiutato il risultato.','El organizador rechazó el resultado.','O organizador recusou o resultado.','Der Organisator hat das Ergebnis abgelehnt.','A szervező elutasította az eredményt.'),
+ 'tn.restore': L('Restaurează turneul meu','Restore my tournament','Restaurer mon tournoi','Ripristina il mio torneo','Restaurar mi torneo','Restaurar o meu torneio','Mein Turnier wiederherstellen','Saját bajnokságom visszaállítása'),
+'tn.st.kept': L('Turneul tău a fost păstrat: îl poți restaura după deconectare.','Your own tournament was kept: you can restore it after disconnecting.','Votre tournoi a été conservé : vous pourrez le restaurer après la déconnexion.','Il tuo torneo è stato conservato: potrai ripristinarlo dopo la disconnessione.','Tu torneo se ha conservado: podrás restaurarlo al desconectar.','O seu torneio foi guardado: pode restaurá-lo depois de desligar.','Dein Turnier wurde gesichert: Du kannst es nach dem Trennen wiederherstellen.','A saját bajnokságod megmaradt: a kapcsolat bontása után visszaállíthatod.'),
+'tn.st.reject': L('Rezultatul a fost refuzat de organizator.','The organizer rejected the result.','L’organisateur a refusé le résultat.','L’organizzatore ha rifiutato il risultato.','El organizador rechazó el resultado.','O organizador recusou o resultado.','Der Organisator hat das Ergebnis abgelehnt.','A szervező elutasította az eredményt.'),
  'tn.noP2p': L('Acest browser nu are WebRTC; sincronizarea nu este disponibilă (exportul text rămâne).','This browser has no WebRTC; sync is unavailable (text export still works).','Ce navigateur n’a pas WebRTC ; la synchronisation est indisponible (l’export texte reste possible).','Questo browser non ha WebRTC; la sincronizzazione non è disponibile (resta l’esportazione di testo).','Este navegador no tiene WebRTC; la sincronización no está disponible (la exportación de texto sigue funcionando).','Este navegador não tem WebRTC; a sincronização não está disponível (a exportação em texto continua).','Dieser Browser hat kein WebRTC; Abgleich nicht verfügbar (Text-Export geht weiterhin).','Ez a böngésző nem tud WebRTC-t; a szinkron nem érhető el (a szöveges export működik).'),
  'tn.export': L('Exportă tabelul (text)','Export table (text)','Exporter le tableau (texte)','Esporta la tabella (testo)','Exportar la tabla (texto)','Exportar a tabela (texto)','Tabelle exportieren (Text)','Tábla exportálása (szöveg)'),
  'tn.import': L('Importă din text','Import from text','Importer depuis le texte','Importa dal testo','Importar desde texto','Importar do texto','Aus Text importieren','Importálás szövegből'),
@@ -12082,6 +12082,20 @@ var cur = null, ctrl = null, netMsg = '', msg = '', confirmNew = false;
 function load(){ try { var raw = localStorage.getItem('domino-fara-frontiere.tourn'); if(raw) cur = sanitize(JSON.parse(raw)); } catch(e){ cur = null; } }
 function save(){ try { if(cur) localStorage.setItem('domino-fara-frontiere.tourn', JSON.stringify(cur)); else localStorage.removeItem('domino-fara-frontiere.tourn'); } catch(e){} }
 load();
+/* turneul propriu al oaspetelui se păstrează într-o copie înainte de a fi înlocuit de cel primit */
+var BAK = 'domino-fara-frontiere.tourn.bak', GOT = 'domino-fara-frontiere.tourn.got';
+function store(k, v){ try { if(v === undefined) return localStorage.getItem(k); if(v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch(e){} return null; }
+function tnKey(x){ return JSON.stringify([x.name, x.format, x.players]); }
+function keepOwn(T){
+  var own = cur && JSON.stringify(cur) !== JSON.stringify(T) && tnKey(cur) !== store(GOT);
+  if(own) store(BAK, JSON.stringify(cur));
+  store(GOT, tnKey(T)); return own;
+}
+function restoreOwn(){
+  var o = null; try { o = sanitize(JSON.parse(store(BAK))); } catch(e){}
+  if(!o) return;
+  cur = o; save(); store(BAK, null); store(GOT, null); msg = ''; netMsg = ''; render();
+}
 
 /* ---------- interfață ---------- */
 var dlg = null, body = null;
@@ -12250,6 +12264,7 @@ function render(){
   clear(body);
   var m = el('p', null, msg); m.id = 'tnMsg'; m.setAttribute('role', 'status'); m.setAttribute('aria-live', 'polite'); m.style.cssText = 'min-height:1.4em;font-weight:700;color:var(--gold2)';
   body.appendChild(m);
+  if(!ctrl && store(BAK)){ var rb = btn(t('tn.restore'), restoreOwn, 'pri'); rb.id = 'tnRestore'; body.appendChild(rb); }
   if(!cur) renderSetup(); else renderTable();
   X.applyI18n && X.applyI18n();
   body.scrollTop = keepScroll;
@@ -12292,7 +12307,7 @@ function connect(){
         snapshot: function(){ return cur ? JSON.parse(JSON.stringify(cur)) : null; },
         hash: function(){ return cur ? JSON.stringify(cur.matches.map(function(m){ return m.res ? (m.res.sa + ':' + m.res.sb + ':' + m.res.w) : (m.res ? 'b' : '-'); })) + '|' + cur.matches.map(function(m){ return m.variant; }).join('') : ''; },
         onState: function(state, info){
-          if(session.role === 'guest' && state){ var T = sanitize(state); if(T){ cur = T; save(); netMsg = t('tn.st.got'); if(dlg && dlg.open) render(); } }
+          if(session.role === 'guest' && state){ var T = sanitize(state); if(T){ var kept = keepOwn(T); cur = T; save(); netMsg = t('tn.st.got') + (kept || store(BAK) ? ' ' + t('tn.st.kept') : ''); if(dlg && dlg.open) render(); } }
         },
         onError: function(e){ netMsg = String(e && e.message || e); if(dlg && dlg.open) render(); }
       });
