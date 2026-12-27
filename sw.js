@@ -1,6 +1,6 @@
 /* fff-pwa v1 · generat de fff-kit/pwa/pwa.mjs · fără cereri externe, fără importScripts */
 'use strict';
-var SLUG = "domino-fara-frontiere", VERSION = "2.3.1";
+var SLUG = "domino-fara-frontiere", VERSION = "2.3.2";
 var PREFIX = 'fff-' + SLUG + '-', CACHE = PREFIX + VERSION + '.u189d86c3';   // versiunea nu conține '-', deci sufixul de după ultimul '-' e versiunea
 var SHELL = ['./manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
